@@ -1,0 +1,3 @@
+function enviarProdutos(){
+    method=post
+}
